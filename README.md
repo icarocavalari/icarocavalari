@@ -1,16 +1,15 @@
 <p align="center">
-  <img src="./banner.svg" alt="Icaro Cavalari — Backend Developer · Java & Spring" width="100%">
+  <img src="./banner.svg" alt="Icaro Cavalari — AI Automation & Data · Python, SQL e LLMs" width="100%">
 </p>
 
 ## 👋 Sobre mim
 
-Desenvolvedor backend com foco em **Java e Spring**, cursando Ciência da Computação. Também construo **automações em Python com IA**. Antes da programação, fui **capitão e jogador profissional de Counter-Strike** por 7 anos, competindo em nível internacional e conquistando 4 títulos nacionais.
+Construo **automações com IA** e **pipelines de dados** em **Python**, e estou cursando Ciência da Computação. Comecei no backend com **Java e Spring**, e antes da programação fui **capitão e jogador profissional de Counter-Strike** por 7 anos, competindo em nível internacional e conquistando 4 títulos nacionais.
 
-- 🎯 Construindo APIs REST com **Java, Spring Boot e Spring Security**, praticando **TDD**
-- 🗄️ Persistência de dados com **PostgreSQL, Spring Data JPA e Hibernate**, com migrations no **Flyway**
-- 🧪 Testes automatizados unitários com **Mockito** e de integração com **Testcontainers**
-- 🐳 Aplicações containerizadas com **Docker** e pipelines de **CI/CD** no GitHub Actions
-- 🤖 Automações em **Python** com **LLMs via API** (Claude, structured outputs)
+- 🤖 Automações em **Python** com **LLMs via API** (Claude), usando **structured outputs** e testes de consistência para medir o acerto
+- 🔗 Integrações entre sistemas via **APIs REST**
+- 📊 Extração, validação e organização de dados com **SQL**, **PostgreSQL** e saída em **Excel**
+- 🧪 Código testado, com **testes automatizados**, **Docker** e **CI/CD** no GitHub Actions
 - 🌎 **Inglês fluente (C1)**, à vontade com documentação técnica e times internacionais
 
 ## 🚀 Projetos em destaque
@@ -21,25 +20,33 @@ Agente que lê as páginas de preços do LinkedIn Sales Navigator e de quatro co
 
 `Python` `Claude API` `Structured Outputs` `Pydantic` `Playwright` `Excel`
 
+### [Qualificador de Leads](https://github.com/icarocavalari/qualificador-leads)
+
+Script que faz a triagem da primeira mensagem de leads imobiliários. Usa a API do Claude com structured outputs e um modelo Pydantic para extrair o que a pessoa procura, define a prioridade de 1 a 5 e sugere a próxima ação do corretor, salvando tudo em um CSV pronto para o CRM.
+
+`Python` `Claude API` `Structured Outputs` `Pydantic` `CSV`
+
 ### [JWT Auth API](https://github.com/icarocavalari/JWT-Auth-API)
 
 API REST de autenticação stateless com JWT e autorização por roles. Testes unitários e de integração, documentação com Swagger, aplicação containerizada e imagem publicada automaticamente no GHCR a cada push.
 
 `Java 17` `Spring Boot` `Spring Security` `MySQL` `JUnit 5` `Mockito` `Testcontainers` `Docker` `GitHub Actions`
 
-### [Next API](https://github.com/icarocavalari/Next-API) · em desenvolvimento
+### [Next API](https://github.com/icarocavalari/Next-API) · pausado
 
-Plataforma de campeonatos de Counter-Strike com times e partidas simulados. Banco relacional modelado do zero no PostgreSQL, migrations com Flyway e ambiente em Docker Compose.
+Plataforma de campeonatos de Counter-Strike com partidas simuladas. Banco relacional modelado do zero no PostgreSQL, com migrations no Flyway e ambiente em Docker Compose.
 
 `Java` `Spring Boot` `Spring Data JPA` `PostgreSQL` `Flyway` `Docker Compose`
 
 ## 🧰 Stack
 
-[![Stack](https://skillicons.dev/icons?i=java,spring,python,postgres,mysql,docker,githubactions,git,linux)](https://skillicons.dev)
+[![Stack](https://skillicons.dev/icons?i=python,postgres,mysql,docker,git,githubactions,linux,java,spring)](https://skillicons.dev)
+
+Também trabalho com **Claude API**, **Playwright**, **Pydantic** e **Excel**.
 
 ## 📚 Formação
 
-- **Bacharelado em Ciência da Computação**, Universidade Cidade de São Paulo (Conclusão prevista para 06/2030)
+- **Bacharelado em Ciência da Computação** (em andamento)
 - **CS50x**, Harvard University
 - **Java Programming I e II**, University of Helsinki (MOOC.fi)
 

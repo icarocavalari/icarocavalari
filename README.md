@@ -40,9 +40,7 @@ Plataforma de campeonatos de Counter-Strike com partidas simuladas. Banco relaci
 
 ## 🧰 Stack
 
-[![Stack](https://skillicons.dev/icons?i=python,postgres,mysql,docker,git,githubactions,linux,java,spring)](https://skillicons.dev)
-
-Também trabalho com **Claude API**, **Playwright**, **Pydantic** e **Excel**.
+`Python` `SQL` `PostgreSQL` `MySQL` `Claude API` `Pydantic` `Playwright` `Excel` `Docker` `Git` `GitHub Actions` `Linux` `Java` `Spring Boot`
 
 ## 📚 Formação
 

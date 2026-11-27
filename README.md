@@ -40,7 +40,9 @@ Plataforma de campeonatos de Counter-Strike com partidas simuladas. Banco relaci
 
 ## 🧰 Stack
 
-`Python` `SQL` `PostgreSQL` `MySQL` `Claude API` `Pydantic` `Playwright` `Excel` `Docker` `Git` `GitHub Actions` `Linux` `Java` `Spring Boot`
+`Python` `SQL` `PostgreSQL` `MySQL` `Claude API` `Pydantic` `Playwright` `Excel`
+
+`Docker` `Git` `GitHub Actions` `Linux` `Java` `Spring Boot`
 
 ## 📚 Formação
 

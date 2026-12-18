@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./banner.svg" alt="Icaro Cavalari — AI Automation & Data · Python, SQL e LLMs" width="100%">
-</p>
-
 ## 👋 Sobre mim
 
 Construo **automações com IA** e **pipelines de dados** em **Python**, e estou cursando Ciência da Computação. Comecei no backend com **Java e Spring**, e antes da programação fui **capitão e jogador profissional de Counter-Strike** por 7 anos, competindo em nível internacional e conquistando 4 títulos nacionais.

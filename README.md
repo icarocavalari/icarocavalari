@@ -4,7 +4,7 @@
 
 ### 👋 About
 
-I work with SQL, Python, Power BI, and applied AI to build analysis and automated workflows for commercial and pricing decisions.
+I build data analysis and practical AI automations to support commercial and pricing decisions.
 
 Before moving into tech, I spent over seven years competing internationally as a professional Counter-Strike player, including three years as team captain. Leading teams under pressure meant preparing data-backed game plans for every opponent and building individual development plans, which led to four consecutive national titles and players later transferred for over 200 thousand dollars combined.
 

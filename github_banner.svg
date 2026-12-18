@@ -1,0 +1,114 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="cardClip">
+      <rect width="900" height="220" rx="12"/>
+    </clipPath>
+
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080D1A"/>
+      <stop offset="54%" stop-color="#0E172A"/>
+      <stop offset="100%" stop-color="#13203A"/>
+    </linearGradient>
+
+    <radialGradient id="skyGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 44) rotate(135) scale(340 220)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.035"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="indigoGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 200) rotate(-20) scale(260 150)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="gridPattern" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94A3B8" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+
+    <linearGradient id="gridFadeGrad" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.3"/>
+    </linearGradient>
+
+    <mask id="gridMask">
+      <rect width="900" height="220" fill="url(#gridFadeGrad)"/>
+    </mask>
+
+    <linearGradient id="accentBar" x1="48" y1="0" x2="92" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+
+    <linearGradient id="areaFade" x1="520" y1="0" x2="865" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.11"/>
+      <stop offset="72%" stop-color="#38BDF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="linePrimary" x1="520" y1="0" x2="865" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="78%" stop-color="#818CF8" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="lineSecondary" x1="540" y1="0" x2="855" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#818CF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="refLineGrad" x1="520" y1="0" x2="868" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#94A3B8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#94A3B8" stop-opacity="0.14"/>
+      <stop offset="80%" stop-color="#94A3B8" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#94A3B8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base gradient and subtle glows -->
+    <rect width="900" height="220" fill="url(#bgGrad)"/>
+    <rect width="900" height="220" fill="url(#skyGlow)"/>
+    <rect width="900" height="220" fill="url(#indigoGlow)"/>
+    <rect width="900" height="220" fill="url(#gridPattern)" mask="url(#gridMask)"/>
+
+    <!-- Right-side subtle analytical curve motif -->
+    <line x1="520" y1="108" x2="868" y2="108" stroke="url(#refLineGrad)" stroke-width="1"/>
+    <line x1="520" y1="146" x2="868" y2="146" stroke="url(#refLineGrad)" stroke-width="1"/>
+    <line x1="520" y1="184" x2="868" y2="184" stroke="url(#refLineGrad)" stroke-width="1"/>
+
+    <path d="M 520 198 C 585 190, 625 162, 675 152 C 728 141, 764 110, 812 96 C 836 89, 852 85, 865 82 L 865 220 L 520 220 Z" fill="url(#areaFade)"/>
+    <path d="M 540 208 C 600 200, 638 178, 686 170 C 735 162, 772 138, 818 124 C 836 119, 846 116, 855 113" stroke="url(#lineSecondary)" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M 520 198 C 585 190, 625 162, 675 152 C 728 141, 764 110, 812 96 C 836 89, 852 85, 865 82" stroke="url(#linePrimary)" stroke-width="2" stroke-linecap="round"/>
+
+    <line x1="774" y1="115" x2="774" y2="192" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="3 3"/>
+
+    <circle cx="624" cy="170" r="5" fill="#38BDF8" fill-opacity="0.14"/>
+    <circle cx="624" cy="170" r="2.2" fill="#38BDF8" fill-opacity="0.62"/>
+
+    <circle cx="696" cy="146" r="5.5" fill="#38BDF8" fill-opacity="0.16"/>
+    <circle cx="696" cy="146" r="2.5" fill="#38BDF8" fill-opacity="0.74"/>
+
+    <circle cx="774" cy="115" r="7.5" fill="#38BDF8" fill-opacity="0.22"/>
+    <circle cx="774" cy="115" r="3" fill="#38BDF8" fill-opacity="0.95"/>
+
+    <!-- Top-right quiet location label -->
+    <text x="852" y="54" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="2" fill="#64748B">SÃO PAULO, BR</text>
+
+    <!-- Left-aligned editorial typography -->
+    <rect x="48" y="44" width="44" height="3.5" rx="1.75" fill="url(#accentBar)"/>
+
+    <text x="48" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8" fill="#F8FAFC">Icaro Cavalari</text>
+
+    <text x="48" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#CBD5E1">Pricing &amp; Business Analytics</text>
+
+    <text x="48" y="170" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#94A3B8">
+      SQL<tspan fill="#38BDF8" font-weight="700">  ·  </tspan>Python<tspan fill="#38BDF8" font-weight="700">  ·  </tspan>Power BI<tspan fill="#38BDF8" font-weight="700">  ·  </tspan>Applied AI
+    </text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="219" rx="11.5" stroke="#1E293B" stroke-width="1"/>
+</svg>
